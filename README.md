@@ -8,9 +8,9 @@
 
 ## 👋 关于我
 
-平时喜欢折腾 NAS、写点小脚本，偶尔也让 AI 搭把手。
+平时喜欢折腾 NAS、写点小脚本。
 
-每次填完坑，都觉得自己肯定能记住。等下次重装，又得从头搜一遍。干脆把过程写进 [博客](https://blog.rxgo.cn/)，给以后的自己留份说明书。要是刚好也帮到了你，那就更好了。
+每次填完坑，都觉得自己肯定能记住。等下次重装，又得从头搜一遍。干脆把过程写进 [博客](https://blog.rxgo.cn/)，给以后留份说明书。要是刚好也帮到了你，那就更好了。
 
 <p><img width="420" src="./assets/tools.svg" alt="Python · Docker · Linux · Cloudflare · GitHub Actions"></p>
 
