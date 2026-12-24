@@ -21,11 +21,11 @@
 ## 📝 最近写了什么
 
 <!-- posts:start -->
+- [Orca 使用教程 把 Codex 反重力和 Claude Code 放到一起用](https://blog.rxgo.cn/posts/lJTG)
 - [家里没有公网 IP，怎么用 Cloudflare Tunnel 访问 NAS 上的服务](https://blog.rxgo.cn/posts/cHno)
 - [家里没有公网 IP，给群晖上的 Uptime Kuma 绑个域名](https://blog.rxgo.cn/posts/BrEX)
 - [小黄鱼接入智能体实现无人值守自动发货](https://blog.rxgo.cn/posts/eO1m)
 - [自用开源项目推荐](https://blog.rxgo.cn/posts/Qlg7)
-- [纯原生sunshine+moonlight实现笔记本自动副屏功能](https://blog.rxgo.cn/posts/10BN)
 <!-- posts:end -->
 
 [去博客看更多文章 →](https://blog.rxgo.cn/)
